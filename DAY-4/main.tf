@@ -16,11 +16,11 @@ resource "aws_subnet" "name" {
   }
 }
 
-# resource "aws_s3_bucket" "name" {
-#   bucket = "vyhsndsnjnnnn"
+resource "aws_s3_bucket" "name" {
+  bucket = "vyhsndsnjnnnn"
+  tags = {
+    Name = "my-s3-bucket"
+  }
 
-#   tags = {
-#     Name = "my-s3-bucket"
-#   }
-# }
+
 
