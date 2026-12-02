@@ -24,5 +24,5 @@ resource "aws_subnet" "public" {
 # 1 terraform plan -target=aws_vpc.name
 # 2) terraform apply -target=aws_vpc.name
 # 3)terraform destroy -target=aws_vpc.name
-# 4)terraform apply -target=aws_vpc.name -auto-approve
+# 4)terraform apply -auto-approve -target=aws_vpc.name 
 # 4)terraform destroy -target=aws_vpc.name -auto-approve
