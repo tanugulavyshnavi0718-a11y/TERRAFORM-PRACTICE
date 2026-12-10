@@ -17,6 +17,9 @@ password             = "1234mysql"
   
 }
 
+
+### USING DATA SOURCE ###
+
 data "aws_subnet" "sub-1" {
   filter {
     name   = "tag:Name"
